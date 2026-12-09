@@ -58,3 +58,28 @@ print(path)
 | `enumerate()` | Returns character positions and characters | `list(enumerate("cat"))` | `[(0, 'c'), (1, 'a'), (2, 't')]` |
 | `any()` | Checks whether at least one character is truthy | `any("abc")` | `True` |
 | `all()` | Checks whether every character is truthy | `all("abc")` | `True` |
+
+
+## String Methods by Category
+
+| Category | Methods |
+|---|---|
+| Case conversion | `upper()`, `lower()`, `capitalize()`, `title()`, `swapcase()`, `casefold()` |
+| Whitespace removal | `strip()`, `lstrip()`, `rstrip()` |
+| Prefix/suffix removal | `removeprefix()`, `removesuffix()` |
+| Searching | `find()`, `rfind()`, `index()`, `rindex()`, `count()` |
+| Checking prefix/suffix | `startswith()`, `endswith()` |
+| Replacing | `replace()` |
+| Splitting | `split()`, `rsplit()`, `splitlines()` |
+| Joining | `join()` |
+| Partitioning | `partition()`, `rpartition()` |
+| Validation | `isalpha()`, `isdigit()`, `isdecimal()`, `isnumeric()`, `isalnum()`, `isspace()` |
+| Case validation | `islower()`, `isupper()`, `istitle()` |
+| Other validation | `isidentifier()`, `isprintable()`, `isascii()` |
+| Formatting | `format()`, `format_map()` |
+| Alignment | `center()`, `ljust()`, `rjust()`, `zfill()` |
+| Tabs | `expandtabs()` |
+| Translation | `maketrans()`, `translate()` |
+| Encoding | `encode()` |
+
+Note: `maketrans()` is a static method of `str`; `translate()` is called on a string.
