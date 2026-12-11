@@ -31,3 +31,13 @@ In programming, a data type is a classification or categorization that specifies
 
 8. **Custom Data Types:**
    - You can also define your custom data types using classes and objects.
+
+
+| Data structure | Ordered? | Allows duplicates? | Mutable? |
+|---|---|---|---|
+| List `[]` | Yes | Yes | Yes |
+| Tuple `()` | Yes | Yes | No |
+| String `""` | Yes | Yes | No |
+| Dictionary `{key: value}` | Yes | No (keys) | Yes |
+| Set `{}` | No | No | Yes |
+| Frozenset | No | No | No |
