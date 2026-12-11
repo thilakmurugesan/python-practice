@@ -4,6 +4,11 @@ A **set** is a built-in Python collection used to store **unique,
 hashable elements**. Sets are useful when you need to remove duplicates,
 test membership quickly, or perform mathematical set operations.
 
+The iteration order is not guaranteed.
+- Does not support indexing.
+- Automatically removes duplicates.
+- Does not guarantee insertion order.
+
 ## 1. Creating sets
 
 ``` python
